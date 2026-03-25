@@ -1,0 +1,17 @@
+{
+  "model": "opus",
+  "permissions": {
+    "allow": [
+      "Bash(cmd /c:*)",
+      "Bash(flutter run)",
+      "Bash(flutter run:*)",
+      "Bash(flutter build apk:*)",
+      "Bash(gradlew assembleDebug --stacktrace)",
+      "Bash(.\\\\gradlew.bat assembleDebug --stacktrace)",
+      "Bash(java:*)",
+      "Bash(javac:*)",
+      "Bash(/model opus:*)",
+      "Bash(claude:*)"
+    ]
+  }
+}
